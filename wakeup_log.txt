@@ -1,0 +1,53 @@
+Execution started at: 2026-03-05 10:13:33.630788
+[2026-03-05 10:13:47.889505] Button not found for app at: https://kmlmaker.streamlit.app/
+[2026-03-05 10:13:51.877089] Successfully woke up app at: https://socmarica.streamlit.app/
+Execution started at: 2026-03-05 10:13:55.813705
+[2026-03-05 10:14:07.909914] Error for app at https://kmlmaker.streamlit.app/: Message: invalid session id: session deleted as the browser has closed the connection
+from disconnected: not connected to DevTools
+  (Session info: chrome=145.0.7632.159); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6fc45aa55
+	0x7ff6fc1b8630
+	0x7ff6fbf4d75d
+	0x7ff6fbf38c72
+	0x7ff6fbf5f015
+	0x7ff6fbfd90e0
+	0x7ff6fbff5282
+	0x7ff6fbf99098
+	0x7ff6fbf99f83
+	0x7ff6fc487810
+	0x7ff6fc481afd
+	0x7ff6fc4a2c1a
+	0x7ff6fc1d3345
+	0x7ff6fc1db81c
+	0x7ff6fc1c1924
+	0x7ff6fc1c1ad6
+	0x7ff6fc1a7e47
+	0x7ffe2fe97374
+	0x7ffe31a3cc91
+
+[2026-03-05 10:14:07.968287] Error for app at https://socmarica.streamlit.app/: Message: invalid session id; For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#invalidsessionidexception
+Stacktrace:
+Symbols not available. Dumping unresolved backtrace:
+	0x7ff6fc45aa55
+	0x7ff6fc1b8630
+	0x7ff6fbf4d546
+	0x7ff6fbf98113
+	0x7ff6fbfd18e2
+	0x7ff6fbfcbb11
+	0x7ff6fbfcadc3
+	0x7ff6fbf16505
+	0x7ff6fc487810
+	0x7ff6fc481afd
+	0x7ff6fc4a2c1a
+	0x7ff6fc1d3345
+	0x7ff6fc1db81c
+	0x7ff6fbf1536a
+	0x7ff6fc5e2b08
+	0x7ffe2fe97374
+	0x7ffe31a3cc91
+
+Execution started at: 2026-03-05 10:14:33.490820
+[2026-03-05 10:14:47.532032] Button not found for app at: https://kmlmaker.streamlit.app/
+[2026-03-05 10:15:00.326994] Button not found for app at: https://socmarica.streamlit.app/
